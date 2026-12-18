@@ -9,14 +9,14 @@
 </p>
 
 <p align="center">
-  <a href="https://mreaggle.github.io/brasil-politico/"><img alt="Abrir o mapa" src="https://img.shields.io/badge/ABRIR-O%20MAPA-E9CB70?style=for-the-badge&labelColor=102536" /></a>
+  <a href="https://mreaggle.com/brasil-politico/"><img alt="Abrir o mapa" src="https://img.shields.io/badge/ABRIR-O%20MAPA-E9CB70?style=for-the-badge&labelColor=102536" /></a>
   <img alt="428 proposições" src="https://img.shields.io/badge/428-PROPOSI%C3%87%C3%95ES-72BBC0?style=for-the-badge&labelColor=102536" />
   <img alt="Card após 30 respostas" src="https://img.shields.io/badge/30-RESPOSTAS%20PARA%20O%20CARD-9DC884?style=for-the-badge&labelColor=102536" />
   <img alt="Sem cadastro" src="https://img.shields.io/badge/SEM-CADASTRO-A798EF?style=for-the-badge&labelColor=102536" />
 </p>
 
 <p align="center">
-  <a href="https://mreaggle.github.io/brasil-politico/">Acessar a página</a> ·
+  <a href="https://mreaggle.com/brasil-politico/">Acessar a página</a> ·
   <a href="#como-usar">Como usar</a> ·
   <a href="#como-ler-o-resultado">Entender o resultado</a> ·
   <a href="#privacidade">Privacidade</a>
@@ -39,7 +39,7 @@
 
 ## Como usar
 
-1. Abra o [mapa](https://mreaggle.github.io/brasil-politico/) e leia a proposição exibida abaixo dele.
+1. Abra o [mapa](https://mreaggle.com/brasil-politico/) e leia a proposição exibida abaixo dele.
 2. Escolha uma das cinco respostas, de **discordo totalmente** a **concordo totalmente**. Se preferir, use **pular**; uma pergunta pulada não conta entre as 30 respostas necessárias para o card.
 3. Observe seu ponto se mover. Você pode arrastar e ampliar o mapa, tocar nos candidatos para ler sua classificação e acompanhar as listas de afinidade.
 4. Após **30 respostas**, selecione **Criar meu card**. O contador mostra quantas faltam: vermelho no início, amarelo quando faltam 15 ou menos e verde quando o card está liberado.
